@@ -1,0 +1,12 @@
+{"kind": "technique_name", "query": "毫针技术是什么技术", "must": ["rec-T001"], "id": "T01"}
+{"kind": "technique_name", "query": "皮部经筋推拿技术是什么技术", "must": ["rec-T033"], "id": "T02"}
+{"kind": "technique_name", "query": "刮痧技术是什么技术", "must": ["rec-T046"], "id": "T03"}
+{"kind": "technique_name", "query": "拔罐（留罐、闪罐、走罐）技术是什么技术", "must": ["rec-T050"], "id": "T04"}
+{"kind": "technique_name", "query": "麦粒灸技术是什么技术", "must": ["rec-T054"], "id": "T05"}
+{"kind": "technique_name", "query": "中药敷贴技术是什么技术", "must": ["rec-T066"], "id": "T06"}
+{"kind": "technique_name", "query": "针刀技术是什么技术", "must": ["rec-T075"], "id": "T07"}
+{"kind": "technique_name", "query": "理筋技术是什么技术", "must": ["rec-T087"], "id": "T08"}
+{"kind": "technique_name", "query": "五禽戏是什么技术", "must": ["rec-T103"], "id": "T09"}
+{"kind": "technique_name", "query": "蜂疗技术是什么技术", "must": ["rec-T115"], "id": "T10"}
+{"kind": "technique_category", "query": "艾灸能治什么", "category": "灸类技术", "id": "T11"}
+{"kind": "negative", "query": "量子计算", "expect_empty": true, "id": "N01"}

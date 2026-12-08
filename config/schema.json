@@ -1,0 +1,527 @@
+{
+  "schema_version": "0.1.1",
+  "generated_at": "2026-11-15",
+  "note": "蒸馏名医 CIR 类型注册表。外壳字段固定，body 按 record_type 注册。首批注册 formula / technique / case。",
+  "envelope": {
+    "description": "所有记录共有的外壳。下游检索只认这一层。",
+    "required": [
+      "record_id",
+      "record_type",
+      "source",
+      "provenance",
+      "evidence"
+    ],
+    "fields": {
+      "record_id": {
+        "type": "string",
+        "pattern": "^rec-[0-9]{4,}$"
+      },
+      "record_type": {
+        "type": "string",
+        "enum": [
+          "formula",
+          "technique",
+          "case"
+        ]
+      },
+      "source": {
+        "type": "object",
+        "required": [
+          "doc_id"
+        ],
+        "fields": {
+          "doc_id": {
+            "type": "string"
+          },
+          "page": {
+            "type": "integer|null",
+            "note": "PDF 用正文页号，人可核对"
+          },
+          "pdf_page": {
+            "type": "integer|null",
+            "note": "PDF 物理页号，回查用"
+          },
+          "block": {
+            "type": "integer|null"
+          },
+          "para": {
+            "type": "integer|null",
+            "note": "docx 用段落号"
+          },
+          "char_start": {
+            "type": "integer|null",
+            "note": "S1：当单元与段落边界不一致时的段内起始偏移"
+          },
+          "char_end": {
+            "type": "integer|null",
+            "note": "S1：段内结束偏移"
+          }
+        }
+      },
+      "provenance": {
+        "type": "object",
+        "fields": {
+          "extractor": {
+            "enum": [
+              "rule",
+              "ocr",
+              "llm",
+              "human"
+            ]
+          },
+          "confidence": {
+            "type": "number",
+            "min": 0,
+            "max": 1
+          },
+          "human_decision": {
+            "type": "string|null"
+          }
+        }
+      },
+      "expert": {
+        "type": "string|null",
+        "note": "记录级署名。doc.author 入库时继承，记录有署名则覆盖"
+      },
+      "clinical": {
+        "type": "object",
+        "fields": {
+          "disease": {
+            "type": "array",
+            "items": "term_id"
+          },
+          "syndrome": {
+            "type": "array",
+            "items": "term_id"
+          },
+          "symptoms": {
+            "type": "array",
+            "items": "term_id"
+          },
+          "tongue": {
+            "type": "array",
+            "items": "term_id"
+          },
+          "pulse": {
+            "type": "array",
+            "items": "term_id"
+          }
+        }
+      },
+      "constraints": {
+        "type": "object",
+        "note": "适应证/禁忌证/注意事项。已结构化的进具体槽位，抽不动的进 unparsed。",
+        "fields": {
+          "indications": {
+            "type": "array",
+            "items": "constraint"
+          },
+          "contraindications": {
+            "type": "array",
+            "items": "constraint"
+          },
+          "cautions": {
+            "type": "array",
+            "items": "constraint"
+          },
+          "unparsed": {
+            "type": "array",
+            "items": "constraint",
+            "note": "抽不成表达式，存原文，不阻断但必须展示"
+          }
+        }
+      },
+      "evidence": {
+        "type": "object",
+        "required": [
+          "original"
+        ],
+        "fields": {
+          "original": {
+            "type": "string",
+            "note": "逐字原文，不改写"
+          },
+          "normalized": {
+            "type": "string"
+          }
+        }
+      },
+      "plain": {
+        "type": "object",
+        "note": "大白话。不参与事实校验",
+        "fields": {
+          "summary": {
+            "type": "string"
+          },
+          "terms": {
+            "type": "array",
+            "items": "term_id"
+          }
+        }
+      },
+      "rationale": {
+        "type": "string",
+        "note": "这条记录对应的「为什么」，论述性内容"
+      },
+      "extra": {
+        "type": "object",
+        "note": "未注册字段的落脚处，防止丢信息"
+      },
+      "missing_reasons": {
+        "type": "object",
+        "note": "字段名 → 缺失原因"
+      }
+    }
+  },
+  "constraint": {
+    "description": "约束的最小表达式。structured 走硬闸门，unparsed 原样展示。",
+    "fields": {
+      "raw": {
+        "type": "string",
+        "required": true,
+        "note": "原文整句"
+      },
+      "parse_status": {
+        "enum": [
+          "structured",
+          "unparsed"
+        ],
+        "required": true
+      },
+      "severity": {
+        "enum": [
+          "禁用",
+          "忌用",
+          "慎用",
+          "不宜",
+          "注意"
+        ],
+        "note": "仅在 structured 时有效"
+      },
+      "expr": {
+        "type": "object",
+        "note": "仅在 structured 时存在",
+        "fields": {
+          "op": {
+            "enum": [
+              "AND",
+              "OR",
+              "NOT"
+            ]
+          },
+          "items": {
+            "type": "array",
+            "items": {
+              "concept": {
+                "type": "term_id"
+              },
+              "negate": {
+                "type": "boolean"
+              },
+              "scope": {
+                "type": "string",
+                "note": "作用部位/条件，如「下腹」「腰骶部」"
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "types": {
+    "formula": {
+      "registered_at": "2026-11-15",
+      "source_evidence": "验方集 10 份（实测 8 份为验方）",
+      "description": "一首方。承载病名/方名/组成/主治/用法/加减。",
+      "body": {
+        "formula_name": {
+          "required": true,
+          "type": "string"
+        },
+        "composition": {
+          "required": true,
+          "type": "array",
+          "items": {
+            "herb_raw": {
+              "type": "string",
+              "note": "原文药名，含炮制前缀如「炒白术」"
+            },
+            "herb_id": {
+              "type": "term_id|null"
+            },
+            "dose": {
+              "type": "number|null",
+              "note": "允许 null（如「升麻克」有单位无数字）"
+            },
+            "dose_max": {
+              "type": "number|null",
+              "note": "区间剂量如「6-15克」"
+            },
+            "unit": {
+              "type": "string|null",
+              "enum_hint": [
+                "克",
+                "g",
+                "钱",
+                "两",
+                "㎎",
+                "毫升"
+              ]
+            },
+            "unit_original": {
+              "type": "string",
+              "note": "原样保留，不换算覆盖"
+            },
+            "prep": {
+              "type": "string|null",
+              "note": "炮制/煎法，如「先煎」「冲服」"
+            },
+            "raw": {
+              "type": "string",
+              "note": "该味的原文片段"
+            }
+          }
+        },
+        "indications": {
+          "required": false,
+          "type": "string",
+          "note": "主治原文。B 型（400首）全空"
+        },
+        "usage": {
+          "required": false,
+          "type": "string"
+        },
+        "modification": {
+          "required": false,
+          "type": "array",
+          "items": "string",
+          "note": "〔加减〕。实测填充率 70%"
+        },
+        "case_refs": {
+          "required": false,
+          "type": "array",
+          "items": "record_id",
+          "note": "〔典型病例〕抽出的 case"
+        },
+        "canonical_name": {
+          "required": false,
+          "type": "string",
+          "note": "S2：方名归一（去加减/加味前缀另记）"
+        },
+        "composition_fingerprint": {
+          "required": false,
+          "type": "string",
+          "note": "S2：关键药味集合 hash，用于同名异方消歧与去重"
+        },
+        "raw_text": {
+          "required": false,
+          "type": "string",
+          "note": "S4：整段原文，抽取失败可退回全文检索"
+        }
+      }
+    },
+    "technique": {
+      "registered_at": "2026-11-15",
+      "source_evidence": "《中医医疗技术手册（2026版）》11 章 128 项",
+      "description": "一项技术。6 段固定骨架：简介 / 器具与方法 / 适应证 / 禁忌证 / 注意事项 / 举例。",
+      "body": {
+        "tech_name": {
+          "required": true,
+          "type": "string"
+        },
+        "category": {
+          "required": true,
+          "type": "string",
+          "note": "章名，11 类之一"
+        },
+        "intro": {
+          "required": true,
+          "type": "string",
+          "note": "节标题后首段，无标题"
+        },
+        "tools": {
+          "required": true,
+          "type": "array",
+          "items": {
+            "name": {
+              "type": "string"
+            },
+            "spec": {
+              "type": "object",
+              "note": "来自参数表，如 {直径: '0.22-0.35mm'}"
+            },
+            "raw": {
+              "type": "string"
+            }
+          }
+        },
+        "steps": {
+          "required": true,
+          "type": "array",
+          "note": "必须支持二级嵌套：进针法下挂 5 种、补泻手法下挂 8 种",
+          "items": {
+            "seq": {
+              "type": "integer"
+            },
+            "action": {
+              "type": "string"
+            },
+            "detail": {
+              "type": "string"
+            },
+            "children": {
+              "type": "array",
+              "items": "step"
+            }
+          }
+        },
+        "indications": {
+          "required": true,
+          "type": "string"
+        },
+        "contraindications": {
+          "required": true,
+          "type": "array",
+          "items": "constraint"
+        },
+        "precautions": {
+          "required": true,
+          "type": "array",
+          "items": "constraint"
+        },
+        "examples": {
+          "required": false,
+          "type": "array",
+          "items": "record_id"
+        }
+      }
+    },
+    "case": {
+      "registered_at": "2026-11-15",
+      "source_evidence": "验方集〔典型病例〕63 处 + 手册「临床应用举例」119 处",
+      "description": "一次具体诊疗。用 treatments[] 引用治法记录，不复制内容。",
+      "body": {
+        "chief_complaint": {
+          "required": true,
+          "type": "string"
+        },
+        "course": {
+          "required": false,
+          "type": "string",
+          "note": "病程与既往"
+        },
+        "syndrome_dx": {
+          "required": false,
+          "type": "string"
+        },
+        "treatments": {
+          "required": false,
+          "type": "array",
+          "items": {
+            "ref_id": "record_id",
+            "type": "record_type",
+            "seq": "integer"
+          },
+          "note": "多模态靠引用聚合，不嵌套"
+        },
+        "outcome": {
+          "required": false,
+          "type": "string",
+          "note": "转归/复诊结果"
+        },
+        "plan_raw": {
+          "required": false,
+          "type": "object",
+          "note": "自由文本方案原文（方剂/药/穴位/技术）；无对应记录可引用时使用"
+        },
+        "unparsed": {
+          "required": false,
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "note": "无法归类的原文句子，保留依据"
+        }
+      }
+    },
+    "regimen": {
+      "registered_at": "2026-11-17",
+      "source_evidence": "《心系肝胆病证与心脑血管疾病》三章 36 条证型处方",
+      "description": "病证教材的证型针灸处方。外壳与 formula/technique/case 不同：record_id 为 reg-000NN，无 record_type/provenance；body 见下。",
+      "body": {
+        "disease": {
+          "required": true,
+          "type": "string"
+        },
+        "chapter": {
+          "required": false,
+          "type": "string|null",
+          "note": "第一章原文无章标题，为 null"
+        },
+        "syndrome": {
+          "required": true,
+          "type": "string"
+        },
+        "symptoms": {
+          "required": true,
+          "type": "string"
+        },
+        "tongue_pulse": {
+          "required": false,
+          "type": "string"
+        },
+        "treatment": {
+          "required": true,
+          "type": "string"
+        },
+        "points": {
+          "required": true,
+          "type": "object",
+          "note": "主方/辅方/处方 → 穴位原文 token"
+        },
+        "source": {
+          "required": true,
+          "type": "object"
+        },
+        "evidence": {
+          "required": true,
+          "type": "object"
+        }
+      }
+    }
+  },
+  "validation_rules": [
+    {
+      "id": "V1",
+      "rule": "envelope.required 全部非空"
+    },
+    {
+      "id": "V2",
+      "rule": "body 中 required=true 的字段非空，否则记 missing_reasons"
+    },
+    {
+      "id": "V3",
+      "rule": "evidence.original 必须能在 source 指向的原文中逐字找到"
+    },
+    {
+      "id": "V4",
+      "rule": "constraint.parse_status=structured 时必须有 expr；unparsed 时必须保留 raw"
+    },
+    {
+      "id": "V5",
+      "rule": "composition[].dose 为 null 时 unit 不得为 null（防止整条丢失）"
+    },
+    {
+      "id": "V6",
+      "rule": "steps[].seq 在同一层级内唯一且连续"
+    },
+    {
+      "id": "V7",
+      "rule": "case.body.treatments[].ref_id 必须存在于 CIR"
+    },
+    {
+      "id": "V8",
+      "rule": "regimen 不套 envelope；body.required 全部非空；points 原值不改"
+    }
+  ]
+}

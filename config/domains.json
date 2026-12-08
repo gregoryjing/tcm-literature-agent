@@ -1,0 +1,84 @@
+{
+  "version": "0.3.0",
+  "note": "术语域注册表。新增域只加条目，不改代码。",
+  "domains": {
+    "technique": {
+      "authority": "中医医疗技术手册(2026版)",
+      "size": 128,
+      "reviewed": true,
+      "source": "manual"
+    },
+    "herb": {
+      "authority": "本草典v1(365)+数据反推(1032)",
+      "size": 360,
+      "reviewed": true,
+      "source": "bencaodian+extract",
+      "note": "标准名365；另有1032写法待做别名映射，频次加权命中71.8%"
+    },
+    "disease": {
+      "authority": "本草典conditions(50)+数据反推(392)",
+      "size": 50,
+      "reviewed": false,
+      "source": "bencaodian+extract"
+    },
+    "symptom": {
+      "authority": "本草典v1(155规范)+历史词表(408)",
+      "size": 439,
+      "reviewed": true,
+      "source": "bencaodian+legacy"
+    },
+    "point": {
+      "authority": "本草典v1(208/361)",
+      "size": 208,
+      "reviewed": true,
+      "source": "bencaodian",
+      "note": "含国际代码+归经+定位；覆盖58%，缺153个"
+    },
+    "syndrome": {
+      "authority": "本草典v1(84)",
+      "size": 120,
+      "reviewed": true,
+      "source": "bencaodian",
+      "note": "含主症/次症/舌象/脉象"
+    },
+    "person": {
+      "authority": "数据反推",
+      "size": null,
+      "reviewed": false,
+      "source": "extract"
+    },
+    "formula": {
+      "authority": "本草典v1(112)+数据反推(997)",
+      "size": 112,
+      "reviewed": false,
+      "source": "bencaodian+extract"
+    },
+    "tongue": {
+      "authority": "本草典v1(25)",
+      "size": 25,
+      "reviewed": true,
+      "source": "bencaodian"
+    },
+    "pulse": {
+      "authority": "本草典v1(28)",
+      "size": 28,
+      "reviewed": true,
+      "source": "bencaodian"
+    },
+    "meridian": {
+      "authority": "本草典v1(14)",
+      "size": 14,
+      "reviewed": true,
+      "source": "bencaodian"
+    },
+    "license_note": "本草典内容为 CC BY-SA 4.0：需署名「本草典编辑部/Bencaodian Editorial」并附链接；衍生作品同协议分发。内部使用不受限。"
+  },
+  "registration_rule": "某域在数据中反复出现 >=50 次，且有权威源或可审候选集，才注册",
+  "built_terms": {
+    "file": "data/04_terms/terms.jsonl",
+    "total": 1356,
+    "reviewed": 1036,
+    "unreviewed": 320,
+    "build_script": "scripts/build_terms.py"
+  }
+}

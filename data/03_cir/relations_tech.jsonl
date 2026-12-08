@@ -1,0 +1,156 @@
+{"from": "rec-T001", "relation": "INDICATED_FOR", "to": "disease-c3148e46", "to_domain": "disease", "surface": "中风", "evidence": "（一）中风（脑出血、脑梗死的恢复期）", "from_section": "examples"}
+{"from": "rec-T001", "relation": "INDICATED_FOR", "to": "disease-564db287", "to_domain": "disease", "surface": "出血", "evidence": "（一）中风（脑出血、脑梗死的恢复期）", "from_section": "examples"}
+{"from": "rec-T001", "relation": "CONTRAINDICATED_FOR", "to": "point-8f44b09c", "to_domain": "point", "surface": "肩井", "evidence": "1. 孕妇的下腹、腰骶部及肩井、合谷、三阴交、至阴等腧穴不宜针刺。"}
+{"from": "rec-T001", "relation": "CONTRAINDICATED_FOR", "to": "point-79f81d4e", "to_domain": "point", "surface": "合谷", "evidence": "1. 孕妇的下腹、腰骶部及肩井、合谷、三阴交、至阴等腧穴不宜针刺。"}
+{"from": "rec-T001", "relation": "CONTRAINDICATED_FOR", "to": "point-9ea3d2d3", "to_domain": "point", "surface": "三阴交", "evidence": "1. 孕妇的下腹、腰骶部及肩井、合谷、三阴交、至阴等腧穴不宜针刺。"}
+{"from": "rec-T001", "relation": "CONTRAINDICATED_FOR", "to": "point-be0833e3", "to_domain": "point", "surface": "至阴", "evidence": "1. 孕妇的下腹、腰骶部及肩井、合谷、三阴交、至阴等腧穴不宜针刺。"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-10f0c2a3", "to_domain": "disease", "surface": "腰椎间盘突出症", "evidence": "落枕、颈椎病、肌筋膜炎、肩关节周围炎、肱骨外上髁炎、腱鞘炎、急性腰扭伤、腰肌劳损、腰椎间盘突出症、棘上（棘间）韧带损伤、梨状肌综合征、膝骨关节炎、踝关节扭伤等骨"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-7b281fba", "to_domain": "disease", "surface": "肩关节周围炎", "evidence": "落枕、颈椎病、肌筋膜炎、肩关节周围炎、肱骨外上髁炎、腱鞘炎、急性腰扭伤、腰肌劳损、腰椎间盘突出症、棘上（棘间）韧带损伤、梨状肌综合征、膝骨关节炎、踝关节扭伤等骨"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-a7d2e9e3", "to_domain": "disease", "surface": "肱骨外上髁炎", "evidence": "落枕、颈椎病、肌筋膜炎、肩关节周围炎、肱骨外上髁炎、腱鞘炎、急性腰扭伤、腰肌劳损、腰椎间盘突出症、棘上（棘间）韧带损伤、梨状肌综合征、膝骨关节炎、踝关节扭伤等骨"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-e06f22c9", "to_domain": "disease", "surface": "急性腰扭伤", "evidence": "落枕、颈椎病、肌筋膜炎、肩关节周围炎、肱骨外上髁炎、腱鞘炎、急性腰扭伤、腰肌劳损、腰椎间盘突出症、棘上（棘间）韧带损伤、梨状肌综合征、膝骨关节炎、踝关节扭伤等骨"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-46c8bf55", "to_domain": "disease", "surface": "膝骨关节炎", "evidence": "落枕、颈椎病、肌筋膜炎、肩关节周围炎、肱骨外上髁炎、腱鞘炎、急性腰扭伤、腰肌劳损、腰椎间盘突出症、棘上（棘间）韧带损伤、梨状肌综合征、膝骨关节炎、踝关节扭伤等骨"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-55e5f61c", "to_domain": "disease", "surface": "筋膜炎", "evidence": "落枕、颈椎病、肌筋膜炎、肩关节周围炎、肱骨外上髁炎、腱鞘炎、急性腰扭伤、腰肌劳损、腰椎间盘突出症、棘上（棘间）韧带损伤、梨状肌综合征、膝骨关节炎、踝关节扭伤等骨"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-9b96fcc2", "to_domain": "disease", "surface": "颈椎病", "evidence": "落枕、颈椎病、肌筋膜炎、肩关节周围炎、肱骨外上髁炎、腱鞘炎、急性腰扭伤、腰肌劳损、腰椎间盘突出症、棘上（棘间）韧带损伤、梨状肌综合征、膝骨关节炎、踝关节扭伤等骨"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-7823ec7a", "to_domain": "disease", "surface": "落枕", "evidence": "落枕、颈椎病、肌筋膜炎、肩关节周围炎、肱骨外上髁炎、腱鞘炎、急性腰扭伤、腰肌劳损、腰椎间盘突出症、棘上（棘间）韧带损伤、梨状肌综合征、膝骨关节炎、踝关节扭伤等骨"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-afd31227", "to_domain": "disease", "surface": "慢性疲劳综合征", "evidence": "胃脘痛、睡眠障碍、痛经、月经不调、慢性疲劳综合征等内科、妇科疾病。"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-e00bb064", "to_domain": "disease", "surface": "月经不调", "evidence": "胃脘痛、睡眠障碍、痛经、月经不调、慢性疲劳综合征等内科、妇科疾病。"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "symptom-5309dc46", "to_domain": "symptom", "surface": "睡眠障碍", "evidence": "胃脘痛、睡眠障碍、痛经、月经不调、慢性疲劳综合征等内科、妇科疾病。"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-a2fc9433", "to_domain": "disease", "surface": "胃脘痛", "evidence": "胃脘痛、睡眠障碍、痛经、月经不调、慢性疲劳综合征等内科、妇科疾病。"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-672a0653", "to_domain": "disease", "surface": "痛经", "evidence": "胃脘痛、睡眠障碍、痛经、月经不调、慢性疲劳综合征等内科、妇科疾病。"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-fdfb3e02", "to_domain": "disease", "surface": "黄褐斑", "evidence": "痤疮、黄褐斑等皮肤科疾病。"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-e7d3e59b", "to_domain": "disease", "surface": "痤疮", "evidence": "痤疮、黄褐斑等皮肤科疾病。"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-6c34b658", "to_domain": "disease", "surface": "项痹", "evidence": "（一）项痹（颈椎病）", "from_section": "examples"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-bf2d7f3a", "to_domain": "disease", "surface": "发热", "evidence": "柔相济，以局部发热、筋肉松软为宜。一般每日 1 次，每次操作 20 分钟左右。", "from_section": "examples"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-c01f16a7", "to_domain": "disease", "surface": "腰痹", "evidence": "（二）腰痹（腰肌劳损）", "from_section": "examples"}
+{"from": "rec-T033", "relation": "INDICATED_FOR", "to": "disease-051b58af", "to_domain": "disease", "surface": "肌痹", "evidence": "（四）肌痹（肌筋膜炎）", "from_section": "examples"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-682df2de", "to_domain": "disease", "surface": "中风后遗症", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "symptom-5309dc46", "to_domain": "symptom", "surface": "睡眠障碍", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-ff7f0895", "to_domain": "disease", "surface": "中暑", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-d5be4ed9", "to_domain": "disease", "surface": "便秘", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-bf2d7f3a", "to_domain": "disease", "surface": "发热", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-d247315a", "to_domain": "disease", "surface": "口僻", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-6b31c104", "to_domain": "disease", "surface": "呃逆", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-d87cdcca", "to_domain": "disease", "surface": "哮喘", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-e7ab1600", "to_domain": "disease", "surface": "头痛", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-e9021cfe", "to_domain": "disease", "surface": "泄泻", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-6111126d", "to_domain": "disease", "surface": "疲劳", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-5838fe02", "to_domain": "disease", "surface": "痹证", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-94bdd089", "to_domain": "disease", "surface": "痿证", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-96fe560c", "to_domain": "disease", "surface": "头晕", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-22697c62", "to_domain": "disease", "surface": "肥胖", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-2afe9516", "to_domain": "disease", "surface": "胁痛", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-a2fc9433", "to_domain": "disease", "surface": "胃痛", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "symptom-9276b4a3", "to_domain": "symptom", "surface": "腹痛", "evidence": "头痛、头晕、睡眠障碍、发热、胃痛、腹痛、便秘、泄泻、中暑、痹证、痿证、口僻、哮喘、中风后遗症、胁痛、呃逆、疲劳、肥胖等内科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-5838fe02", "to_domain": "disease", "surface": "痹证", "evidence": "落枕、项痹、腰痹等痹证，以及静脉曲张等外科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-c01f16a7", "to_domain": "disease", "surface": "腰痹", "evidence": "落枕、项痹、腰痹等痹证，以及静脉曲张等外科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-7823ec7a", "to_domain": "disease", "surface": "落枕", "evidence": "落枕、项痹、腰痹等痹证，以及静脉曲张等外科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-6c34b658", "to_domain": "disease", "surface": "项痹", "evidence": "落枕、项痹、腰痹等痹证，以及静脉曲张等外科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-e00bb064", "to_domain": "disease", "surface": "月经不调", "evidence": "痛经、月经不调、带下病、闭经等妇科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-5e1c0224", "to_domain": "disease", "surface": "带下病", "evidence": "痛经、月经不调、带下病、闭经等妇科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-672a0653", "to_domain": "disease", "surface": "痛经", "evidence": "痛经、月经不调、带下病、闭经等妇科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-544082cd", "to_domain": "disease", "surface": "闭经", "evidence": "痛经、月经不调、带下病、闭经等妇科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-8671a88d", "to_domain": "disease", "surface": "荨麻疹", "evidence": "黄褐斑、痤疮、荨麻疹等皮肤科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-fdfb3e02", "to_domain": "disease", "surface": "黄褐斑", "evidence": "黄褐斑、痤疮、荨麻疹等皮肤科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-e7d3e59b", "to_domain": "disease", "surface": "痤疮", "evidence": "黄褐斑、痤疮、荨麻疹等皮肤科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-a1298779", "to_domain": "disease", "surface": "耳聋", "evidence": "耳鸣、耳聋等五官科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-97643cf1", "to_domain": "disease", "surface": "耳鸣", "evidence": "耳鸣、耳聋等五官科疾病。"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-9b96fcc2", "to_domain": "disease", "surface": "颈椎病", "evidence": "（一）项痹（颈椎病）", "from_section": "examples"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "symptom-961845a6", "to_domain": "symptom", "surface": "身体消瘦", "evidence": "10 ～ 20 次。身体消瘦、颈椎棘突明显突出者，宜用刮痧板的边角由上向下依次点压按", "from_section": "examples"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-5ca7060a", "to_domain": "disease", "surface": "肩背痛", "evidence": "刮痧对于缓解颈项痛、肩背痛、上肢痛、头晕、头痛等，效果尤为明显，配合按", "from_section": "examples"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-7b281fba", "to_domain": "disease", "surface": "肩关节周围炎", "evidence": "（二）漏肩风（肩关节周围炎）", "from_section": "examples"}
+{"from": "rec-T046", "relation": "INDICATED_FOR", "to": "disease-10f0c2a3", "to_domain": "disease", "surface": "腰椎间盘突出症", "evidence": "（三）腰痹（腰肌劳损、腰椎间盘突出症）", "from_section": "examples"}
+{"from": "rec-T046", "relation": "CONTRAINDICATED_FOR", "to": "point-079a53c6", "to_domain": "point", "surface": "水沟", "evidence": "水，并注意保暖。必要时用刮痧板点按患者百会、水沟、内关、足三里、涌泉等穴。"}
+{"from": "rec-T046", "relation": "CONTRAINDICATED_FOR", "to": "point-c9559bf9", "to_domain": "point", "surface": "内关", "evidence": "水，并注意保暖。必要时用刮痧板点按患者百会、水沟、内关、足三里、涌泉等穴。"}
+{"from": "rec-T046", "relation": "CONTRAINDICATED_FOR", "to": "point-bf60e9ed", "to_domain": "point", "surface": "足三里", "evidence": "水，并注意保暖。必要时用刮痧板点按患者百会、水沟、内关、足三里、涌泉等穴。"}
+{"from": "rec-T046", "relation": "CONTRAINDICATED_FOR", "to": "point-6fe8d299", "to_domain": "point", "surface": "涌泉", "evidence": "水，并注意保暖。必要时用刮痧板点按患者百会、水沟、内关、足三里、涌泉等穴。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-afd31227", "to_domain": "disease", "surface": "慢性疲劳综合征", "evidence": "留罐法主治感冒、咳嗽、颈椎病、腰痹、带状疱疹及后遗神经痛、荨麻疹、软组织损伤、腰肌劳损、睡眠障碍、胃肠功能紊乱、慢性疲劳综合征、痛经、小儿遗尿等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-88aef380", "to_domain": "disease", "surface": "软组织损伤", "evidence": "留罐法主治感冒、咳嗽、颈椎病、腰痹、带状疱疹及后遗神经痛、荨麻疹、软组织损伤、腰肌劳损、睡眠障碍、胃肠功能紊乱、慢性疲劳综合征、痛经、小儿遗尿等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-e0ed3763", "to_domain": "disease", "surface": "小儿遗尿", "evidence": "留罐法主治感冒、咳嗽、颈椎病、腰痹、带状疱疹及后遗神经痛、荨麻疹、软组织损伤、腰肌劳损、睡眠障碍、胃肠功能紊乱、慢性疲劳综合征、痛经、小儿遗尿等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-9fd36fd0", "to_domain": "disease", "surface": "带状疱疹", "evidence": "留罐法主治感冒、咳嗽、颈椎病、腰痹、带状疱疹及后遗神经痛、荨麻疹、软组织损伤、腰肌劳损、睡眠障碍、胃肠功能紊乱、慢性疲劳综合征、痛经、小儿遗尿等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "symptom-5309dc46", "to_domain": "symptom", "surface": "睡眠障碍", "evidence": "留罐法主治感冒、咳嗽、颈椎病、腰痹、带状疱疹及后遗神经痛、荨麻疹、软组织损伤、腰肌劳损、睡眠障碍、胃肠功能紊乱、慢性疲劳综合征、痛经、小儿遗尿等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-052a710c", "to_domain": "disease", "surface": "神经痛", "evidence": "留罐法主治感冒、咳嗽、颈椎病、腰痹、带状疱疹及后遗神经痛、荨麻疹、软组织损伤、腰肌劳损、睡眠障碍、胃肠功能紊乱、慢性疲劳综合征、痛经、小儿遗尿等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-8671a88d", "to_domain": "disease", "surface": "荨麻疹", "evidence": "留罐法主治感冒、咳嗽、颈椎病、腰痹、带状疱疹及后遗神经痛、荨麻疹、软组织损伤、腰肌劳损、睡眠障碍、胃肠功能紊乱、慢性疲劳综合征、痛经、小儿遗尿等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-9b96fcc2", "to_domain": "disease", "surface": "颈椎病", "evidence": "留罐法主治感冒、咳嗽、颈椎病、腰痹、带状疱疹及后遗神经痛、荨麻疹、软组织损伤、腰肌劳损、睡眠障碍、胃肠功能紊乱、慢性疲劳综合征、痛经、小儿遗尿等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-992cfcbc", "to_domain": "disease", "surface": "咳嗽", "evidence": "留罐法主治感冒、咳嗽、颈椎病、腰痹、带状疱疹及后遗神经痛、荨麻疹、软组织损伤、腰肌劳损、睡眠障碍、胃肠功能紊乱、慢性疲劳综合征、痛经、小儿遗尿等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-2db849ec", "to_domain": "disease", "surface": "感冒", "evidence": "留罐法主治感冒、咳嗽、颈椎病、腰痹、带状疱疹及后遗神经痛、荨麻疹、软组织损伤、腰肌劳损、睡眠障碍、胃肠功能紊乱、慢性疲劳综合征、痛经、小儿遗尿等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-672a0653", "to_domain": "disease", "surface": "痛经", "evidence": "留罐法主治感冒、咳嗽、颈椎病、腰痹、带状疱疹及后遗神经痛、荨麻疹、软组织损伤、腰肌劳损、睡眠障碍、胃肠功能紊乱、慢性疲劳综合征、痛经、小儿遗尿等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-c01f16a7", "to_domain": "disease", "surface": "腰痹", "evidence": "留罐法主治感冒、咳嗽、颈椎病、腰痹、带状疱疹及后遗神经痛、荨麻疹、软组织损伤、腰肌劳损、睡眠障碍、胃肠功能紊乱、慢性疲劳综合征、痛经、小儿遗尿等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-d247315a", "to_domain": "disease", "surface": "口僻", "evidence": "闪罐法多用于治疗局部皮肤麻木、疼痛、身体虚弱及功能减退等病症，如口僻、股外侧皮神经炎等，特别适用于不宜留罐的部位（如面部）及儿童患者。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "symptom-7399a45c", "to_domain": "symptom", "surface": "麻木", "evidence": "闪罐法多用于治疗局部皮肤麻木、疼痛、身体虚弱及功能减退等病症，如口僻、股外侧皮神经炎等，特别适用于不宜留罐的部位（如面部）及儿童患者。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-78f5a1ac", "to_domain": "disease", "surface": "带状疱疹后遗神经痛", "evidence": "走罐法主治颈椎病、肩周炎、项背筋膜炎、银屑病、感冒、腰痹、带状疱疹后遗神经痛、急性热病等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-55e5f61c", "to_domain": "disease", "surface": "筋膜炎", "evidence": "走罐法主治颈椎病、肩周炎、项背筋膜炎、银屑病、感冒、腰痹、带状疱疹后遗神经痛、急性热病等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-7b281fba", "to_domain": "disease", "surface": "肩周炎", "evidence": "走罐法主治颈椎病、肩周炎、项背筋膜炎、银屑病、感冒、腰痹、带状疱疹后遗神经痛、急性热病等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-e30f37b2", "to_domain": "disease", "surface": "银屑病", "evidence": "走罐法主治颈椎病、肩周炎、项背筋膜炎、银屑病、感冒、腰痹、带状疱疹后遗神经痛、急性热病等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-9b96fcc2", "to_domain": "disease", "surface": "颈椎病", "evidence": "走罐法主治颈椎病、肩周炎、项背筋膜炎、银屑病、感冒、腰痹、带状疱疹后遗神经痛、急性热病等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-2db849ec", "to_domain": "disease", "surface": "感冒", "evidence": "走罐法主治颈椎病、肩周炎、项背筋膜炎、银屑病、感冒、腰痹、带状疱疹后遗神经痛、急性热病等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-c01f16a7", "to_domain": "disease", "surface": "腰痹", "evidence": "走罐法主治颈椎病、肩周炎、项背筋膜炎、银屑病、感冒、腰痹、带状疱疹后遗神经痛、急性热病等病症。"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-8c0a5e04", "to_domain": "disease", "surface": "急慢性支气管炎", "evidence": "（一）咳嗽（急慢性支气管炎）", "from_section": "examples"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-20bc8f88", "to_domain": "disease", "surface": "痰湿", "evidence": "侧。风热犯肺证配合大椎穴，痰湿蕴肺证配合双侧脾俞穴。采用火罐法将罐吸拔于施术", "from_section": "examples"}
+{"from": "rec-T050", "relation": "INDICATED_FOR", "to": "disease-f76409cc", "to_domain": "disease", "surface": "面神经炎", "evidence": "（三）口僻（面神经炎）", "from_section": "examples"}
+{"from": "rec-T050", "relation": "CONTRAINDICATED_FOR", "to": "point-79f81d4e", "to_domain": "point", "surface": "合谷", "evidence": "热水或糖水，按揉内关、合谷、太阳、足三里等穴。严重者按急症处理。拔罐后需盖好"}
+{"from": "rec-T050", "relation": "CONTRAINDICATED_FOR", "to": "point-bf60e9ed", "to_domain": "point", "surface": "足三里", "evidence": "热水或糖水，按揉内关、合谷、太阳、足三里等穴。严重者按急症处理。拔罐后需盖好"}
+{"from": "rec-T054", "relation": "INDICATED_FOR", "to": "disease-d87cdcca", "to_domain": "disease", "surface": "哮喘", "evidence": "凡灸法之适应证，均可用此灸法。麦粒灸技术适用于一些慢性顽固性疾病，如哮喘、慢性胃肠疾病、慢性气管炎、风寒湿痹等，以及气血虚弱证、虚寒轻证，如阳痿、遗精、早泄、小"}
+{"from": "rec-T054", "relation": "INDICATED_FOR", "to": "disease-e73f9f23", "to_domain": "disease", "surface": "早泄", "evidence": "凡灸法之适应证，均可用此灸法。麦粒灸技术适用于一些慢性顽固性疾病，如哮喘、慢性胃肠疾病、慢性气管炎、风寒湿痹等，以及气血虚弱证、虚寒轻证，如阳痿、遗精、早泄、小"}
+{"from": "rec-T054", "relation": "INDICATED_FOR", "to": "disease-570281b1", "to_domain": "disease", "surface": "遗精", "evidence": "凡灸法之适应证，均可用此灸法。麦粒灸技术适用于一些慢性顽固性疾病，如哮喘、慢性胃肠疾病、慢性气管炎、风寒湿痹等，以及气血虚弱证、虚寒轻证，如阳痿、遗精、早泄、小"}
+{"from": "rec-T054", "relation": "INDICATED_FOR", "to": "disease-a76b88f3", "to_domain": "disease", "surface": "阳痿", "evidence": "凡灸法之适应证，均可用此灸法。麦粒灸技术适用于一些慢性顽固性疾病，如哮喘、慢性胃肠疾病、慢性气管炎、风寒湿痹等，以及气血虚弱证、虚寒轻证，如阳痿、遗精、早泄、小"}
+{"from": "rec-T054", "relation": "INDICATED_FOR", "to": "disease-9fd36fd0", "to_domain": "disease", "surface": "带状疱疹", "evidence": "（一）蛇串疮（带状疱疹）", "from_section": "examples"}
+{"from": "rec-T054", "relation": "INDICATED_FOR", "to": "disease-cca50d2e", "to_domain": "disease", "surface": "喘息性支气管炎", "evidence": "（二）哮病（支气管哮喘、喘息性支气管炎）", "from_section": "examples"}
+{"from": "rec-T054", "relation": "INDICATED_FOR", "to": "disease-da0b78c3", "to_domain": "disease", "surface": "支气管哮喘", "evidence": "（二）哮病（支气管哮喘、喘息性支气管炎）", "from_section": "examples"}
+{"from": "rec-T054", "relation": "INDICATED_FOR", "to": "disease-a32336e9", "to_domain": "disease", "surface": "哮病", "evidence": "（二）哮病（支气管哮喘、喘息性支气管炎）", "from_section": "examples"}
+{"from": "rec-T066", "relation": "INDICATED_FOR", "to": "disease-10f0c2a3", "to_domain": "disease", "surface": "腰椎间盘突出症", "evidence": "腰肌劳损、腰椎间盘突出症、颈椎病等骨伤科疾病。"}
+{"from": "rec-T066", "relation": "INDICATED_FOR", "to": "disease-9b96fcc2", "to_domain": "disease", "surface": "颈椎病", "evidence": "腰肌劳损、腰椎间盘突出症、颈椎病等骨伤科疾病。"}
+{"from": "rec-T066", "relation": "INDICATED_FOR", "to": "disease-ce150aa5", "to_domain": "disease", "surface": "高血压", "evidence": "上呼吸道感染、肺气肿、胃肠炎、高血压、便秘等内科疾病。"}
+{"from": "rec-T066", "relation": "INDICATED_FOR", "to": "disease-d5be4ed9", "to_domain": "disease", "surface": "便秘", "evidence": "上呼吸道感染、肺气肿、胃肠炎、高血压、便秘等内科疾病。"}
+{"from": "rec-T066", "relation": "INDICATED_FOR", "to": "disease-40c81de9", "to_domain": "disease", "surface": "急性乳腺炎", "evidence": "月经失调、急性乳腺炎、盆腔炎等妇科疾病。"}
+{"from": "rec-T066", "relation": "INDICATED_FOR", "to": "disease-d764f861", "to_domain": "disease", "surface": "盆腔炎", "evidence": "月经失调、急性乳腺炎、盆腔炎等妇科疾病。"}
+{"from": "rec-T066", "relation": "INDICATED_FOR", "to": "disease-e0ed3763", "to_domain": "disease", "surface": "小儿遗尿", "evidence": "小儿感冒、小儿咳嗽、小儿厌食、小儿遗尿等儿科疾病。"}
+{"from": "rec-T066", "relation": "INDICATED_FOR", "to": "disease-a2886df3", "to_domain": "disease", "surface": "厌食", "evidence": "小儿感冒、小儿咳嗽、小儿厌食、小儿遗尿等儿科疾病。"}
+{"from": "rec-T066", "relation": "INDICATED_FOR", "to": "disease-992cfcbc", "to_domain": "disease", "surface": "咳嗽", "evidence": "小儿感冒、小儿咳嗽、小儿厌食、小儿遗尿等儿科疾病。"}
+{"from": "rec-T066", "relation": "INDICATED_FOR", "to": "disease-2db849ec", "to_domain": "disease", "surface": "感冒", "evidence": "小儿感冒、小儿咳嗽、小儿厌食、小儿遗尿等儿科疾病。"}
+{"from": "rec-T066", "relation": "INDICATED_FOR", "to": "disease-da0b78c3", "to_domain": "disease", "surface": "支气管哮喘", "evidence": "（一）哮病（支气管哮喘）", "from_section": "examples"}
+{"from": "rec-T066", "relation": "INDICATED_FOR", "to": "disease-a32336e9", "to_domain": "disease", "surface": "哮病", "evidence": "（一）哮病（支气管哮喘）", "from_section": "examples"}
+{"from": "rec-T066", "relation": "INDICATED_FOR", "to": "disease-41e9f46f", "to_domain": "disease", "surface": "肺胀", "evidence": "（三）肺胀（慢性阻塞性肺疾病）", "from_section": "examples"}
+{"from": "rec-T066", "relation": "INDICATED_FOR", "to": "disease-0bacc7f5", "to_domain": "disease", "surface": "原发性痛经", "evidence": "（四）痛经（原发性痛经）", "from_section": "examples"}
+{"from": "rec-T066", "relation": "INDICATED_FOR", "to": "disease-672a0653", "to_domain": "disease", "surface": "痛经", "evidence": "（四）痛经（原发性痛经）", "from_section": "examples"}
+{"from": "rec-T075", "relation": "INDICATED_FOR", "to": "disease-88aef380", "to_domain": "disease", "surface": "软组织损伤", "evidence": "多种软组织损伤引起的顽固性疼痛。"}
+{"from": "rec-T075", "relation": "INDICATED_FOR", "to": "disease-10f0c2a3", "to_domain": "disease", "surface": "腰椎间盘突出症", "evidence": "部分骨关节退行性疾病，如颈椎病、腰椎间盘突出症、膝骨关节炎等。"}
+{"from": "rec-T075", "relation": "INDICATED_FOR", "to": "disease-46c8bf55", "to_domain": "disease", "surface": "膝骨关节炎", "evidence": "部分骨关节退行性疾病，如颈椎病、腰椎间盘突出症、膝骨关节炎等。"}
+{"from": "rec-T075", "relation": "INDICATED_FOR", "to": "disease-9b96fcc2", "to_domain": "disease", "surface": "颈椎病", "evidence": "部分骨关节退行性疾病，如颈椎病、腰椎间盘突出症、膝骨关节炎等。"}
+{"from": "rec-T075", "relation": "INDICATED_FOR", "to": "symptom-5309dc46", "to_domain": "symptom", "surface": "睡眠障碍", "evidence": "脊柱相关疾病，如眩晕、头痛、睡眠障碍、心悸等。"}
+{"from": "rec-T075", "relation": "INDICATED_FOR", "to": "disease-e7ab1600", "to_domain": "disease", "surface": "头痛", "evidence": "脊柱相关疾病，如眩晕、头痛、睡眠障碍、心悸等。"}
+{"from": "rec-T075", "relation": "INDICATED_FOR", "to": "disease-84077edd", "to_domain": "disease", "surface": "心悸", "evidence": "脊柱相关疾病，如眩晕、头痛、睡眠障碍、心悸等。"}
+{"from": "rec-T075", "relation": "INDICATED_FOR", "to": "disease-96fe560c", "to_domain": "disease", "surface": "眩晕", "evidence": "脊柱相关疾病，如眩晕、头痛、睡眠障碍、心悸等。"}
+{"from": "rec-T075", "relation": "INDICATED_FOR", "to": "disease-682df2de", "to_domain": "disease", "surface": "中风后遗症", "evidence": "中风后遗症、帕金森病、抑郁症、癫痫等。"}
+{"from": "rec-T075", "relation": "INDICATED_FOR", "to": "disease-f996b587", "to_domain": "disease", "surface": "帕金森病", "evidence": "中风后遗症、帕金森病、抑郁症、癫痫等。"}
+{"from": "rec-T075", "relation": "INDICATED_FOR", "to": "disease-025d76c8", "to_domain": "disease", "surface": "抑郁症", "evidence": "中风后遗症、帕金森病、抑郁症、癫痫等。"}
+{"from": "rec-T075", "relation": "INDICATED_FOR", "to": "disease-6c34b658", "to_domain": "disease", "surface": "项痹", "evidence": "（一）项痹（颈型颈椎病）", "from_section": "examples"}
+{"from": "rec-T075", "relation": "INDICATED_FOR", "to": "disease-7b281fba", "to_domain": "disease", "surface": "肩关节周围炎", "evidence": "（二）肩凝症（肩关节周围炎）", "from_section": "examples"}
+{"from": "rec-T075", "relation": "INDICATED_FOR", "to": "disease-c01f16a7", "to_domain": "disease", "surface": "腰痹", "evidence": "（三）腰痹（第三腰椎横突综合征）", "from_section": "examples"}
+{"from": "rec-T075", "relation": "INDICATED_FOR", "to": "symptom-03c78e57", "to_domain": "symptom", "surface": "休息后减轻", "evidence": "本病的突出特征是膝关节前部疼痛或深部酸痛，活动后加重，休息后减轻。膝关", "from_section": "examples"}
+{"from": "rec-T075", "relation": "INDICATED_FOR", "to": "disease-e05ca17e", "to_domain": "disease", "surface": "肿胀", "evidence": "韧带两侧均肿胀。发作期皮温稍升高。股四头肌轻度萎缩。髌下脂肪垫肥厚，相应区域", "from_section": "examples"}
+{"from": "rec-T087", "relation": "INDICATED_FOR", "to": "disease-8c574ac4", "to_domain": "disease", "surface": "骨关节炎", "evidence": "骨关节炎引起的肢体疼痛、活动不利等。"}
+{"from": "rec-T087", "relation": "INDICATED_FOR", "to": "disease-10f0c2a3", "to_domain": "disease", "surface": "腰椎间盘突出症", "evidence": "（一）腰痹（腰椎间盘突出症）", "from_section": "examples"}
+{"from": "rec-T087", "relation": "INDICATED_FOR", "to": "disease-c01f16a7", "to_domain": "disease", "surface": "腰痹", "evidence": "（一）腰痹（腰椎间盘突出症）", "from_section": "examples"}
+{"from": "rec-T087", "relation": "INDICATED_FOR", "to": "disease-9b96fcc2", "to_domain": "disease", "surface": "颈椎病", "evidence": "（二）项痹（神经根型颈椎病）", "from_section": "examples"}
+{"from": "rec-T087", "relation": "INDICATED_FOR", "to": "disease-6c34b658", "to_domain": "disease", "surface": "项痹", "evidence": "（二）项痹（神经根型颈椎病）", "from_section": "examples"}
+{"from": "rec-T103", "relation": "USES_POINT", "to": "point-bbb1f2fd", "to_domain": "point", "surface": "劳宫穴", "evidence": ""}
+{"from": "rec-T103", "relation": "USES_POINT", "to": "point-9f4bb301", "to_domain": "point", "surface": "鸠尾穴", "evidence": ""}
+{"from": "rec-T103", "relation": "USES_POINT", "to": "point-43b11d01", "to_domain": "point", "surface": "中脘穴", "evidence": ""}
+{"from": "rec-T103", "relation": "USES_POINT", "to": "point-6fe8d299", "to_domain": "point", "surface": "涌泉穴", "evidence": ""}
+{"from": "rec-T103", "relation": "USES_POINT", "to": "point-225f0bd0", "to_domain": "point", "surface": "命门穴", "evidence": ""}
+{"from": "rec-T103", "relation": "USES_POINT", "to": "point-def912f3", "to_domain": "point", "surface": "承浆穴", "evidence": ""}
+{"from": "rec-T115", "relation": "INDICATED_FOR", "to": "disease-cf2c95be", "to_domain": "disease", "surface": "脑卒中后遗症", "evidence": "神经痛、重症肌无力、帕金森病、脑卒中后遗症、冠心病、静脉血栓、血栓闭塞性脉管炎等神经、血管疾病。"}
+{"from": "rec-T115", "relation": "INDICATED_FOR", "to": "disease-f996b587", "to_domain": "disease", "surface": "帕金森病", "evidence": "神经痛、重症肌无力、帕金森病、脑卒中后遗症、冠心病、静脉血栓、血栓闭塞性脉管炎等神经、血管疾病。"}
+{"from": "rec-T115", "relation": "INDICATED_FOR", "to": "disease-23a429a2", "to_domain": "disease", "surface": "冠心病", "evidence": "神经痛、重症肌无力、帕金森病、脑卒中后遗症、冠心病、静脉血栓、血栓闭塞性脉管炎等神经、血管疾病。"}
+{"from": "rec-T115", "relation": "INDICATED_FOR", "to": "disease-052a710c", "to_domain": "disease", "surface": "神经痛", "evidence": "神经痛、重症肌无力、帕金森病、脑卒中后遗症、冠心病、静脉血栓、血栓闭塞性脉管炎等神经、血管疾病。"}
+{"from": "rec-T115", "relation": "INDICATED_FOR", "to": "symptom-3afe6fd6", "to_domain": "symptom", "surface": "无力", "evidence": "神经痛、重症肌无力、帕金森病、脑卒中后遗症、冠心病、静脉血栓、血栓闭塞性脉管炎等神经、血管疾病。"}
+{"from": "rec-T115", "relation": "INDICATED_FOR", "to": "disease-0901b01c", "to_domain": "disease", "surface": "类风湿关节炎", "evidence": "风湿性关节炎、类风湿关节炎、多发性硬化症、小儿反复呼吸道感染、变应性鼻炎等免疫紊乱疾病。"}
+{"from": "rec-T115", "relation": "INDICATED_FOR", "to": "disease-1fca3c30", "to_domain": "disease", "surface": "风湿性关节炎", "evidence": "风湿性关节炎、类风湿关节炎、多发性硬化症、小儿反复呼吸道感染、变应性鼻炎等免疫紊乱疾病。"}
+{"from": "rec-T115", "relation": "INDICATED_FOR", "to": "disease-be06fc67", "to_domain": "disease", "surface": "变应性鼻炎", "evidence": "风湿性关节炎、类风湿关节炎、多发性硬化症、小儿反复呼吸道感染、变应性鼻炎等免疫紊乱疾病。"}
+{"from": "rec-T115", "relation": "INDICATED_FOR", "to": "disease-7b281fba", "to_domain": "disease", "surface": "肩关节周围炎", "evidence": "颈椎病、颈肩综合征、肩关节周围炎、筋膜炎、滑膜炎、跟腱炎等骨科疾病。"}
+{"from": "rec-T115", "relation": "INDICATED_FOR", "to": "disease-55e5f61c", "to_domain": "disease", "surface": "筋膜炎", "evidence": "颈椎病、颈肩综合征、肩关节周围炎、筋膜炎、滑膜炎、跟腱炎等骨科疾病。"}
+{"from": "rec-T115", "relation": "INDICATED_FOR", "to": "disease-9b96fcc2", "to_domain": "disease", "surface": "颈椎病", "evidence": "颈椎病、颈肩综合征、肩关节周围炎、筋膜炎、滑膜炎、跟腱炎等骨科疾病。"}
+{"from": "rec-T115", "relation": "INDICATED_FOR", "to": "disease-5838fe02", "to_domain": "disease", "surface": "痹证", "evidence": "（一）痹证（风湿性关节炎）", "from_section": "examples"}
+{"from": "rec-T115", "relation": "INDICATED_FOR", "to": "disease-abab7f54", "to_domain": "disease", "surface": "痛痹", "evidence": "行痹取穴风门、膈俞、肝俞；痛痹取穴肾俞、命门；着痹取穴脾俞、足三 里、阳陵", "from_section": "examples"}
+{"from": "rec-T115", "relation": "INDICATED_FOR", "to": "disease-a943c254", "to_domain": "disease", "surface": "热痹", "evidence": "泉；热痹取穴大椎、曲池。除阿是穴外，局部辨证取穴常用穴位如下：膝关节取犊鼻、", "from_section": "examples"}
+{"from": "rec-T115", "relation": "INDICATED_FOR", "to": "disease-992cfcbc", "to_domain": "disease", "surface": "咳嗽", "evidence": "（二）小儿咳嗽（上呼吸道感染）", "from_section": "examples"}

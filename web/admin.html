@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>开发端 · 蒸馏名医</title>
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('zl-theme');
+        if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        document.documentElement.dataset.theme = t;
+        window.addEventListener('storage', function (e) {
+          if (e.key === 'zl-theme') {
+            document.documentElement.dataset.theme = e.newValue || 'light';
+          }
+        });
+        document.addEventListener('visibilitychange', function () {
+          if (document.visibilityState === 'visible') {
+            var cur = localStorage.getItem('zl-theme');
+            if (cur) document.documentElement.dataset.theme = cur;
+          }
+        });
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/style.css?v=20261119f">
+  <link rel="stylesheet" href="/admin.css?v=20261119f">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="/" aria-label="返回中台">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M2.5 12h4l2.2-5 3.6 10 2.2-5h7"/>
+          </svg>
+        </span>
+        <span>蒸馏名医 · 开发端</span>
+      </a>
+      <div class="nav-links">
+        <a class="nav-link" href="/chat">用户端</a>
+        <a class="nav-link" href="/">返回中台</a>
+        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换明暗模式">◐</button>
+        <button class="icon-btn" id="starBtn" type="button" aria-label="本体与语义">★</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="admin-main">
+    <section class="admin-head">
+      <p class="hero-kicker">开发端</p>
+      <h1>选择用户端<br><span class="hero-dim">实际生效的数据。</span></h1>
+      <p class="admin-sub">保存后，用户端<strong>新建对话</strong>只在这批资料里检索。已有对话保留创建时的范围，不会被暗改。</p>
+      <div class="stats-grid" id="statsGrid"></div>
+    </section>
+
+    <section class="admin-card import-card">
+      <div class="admin-card-head">
+        <div>
+          <h2>上传数据</h2>
+          <p>支持 docx / pdf / doc / csv / txt / md；可批量选择，先预览再确认入库。扫描版 PDF 需要 OCR，暂不支持。</p>
+        </div>
+        <span class="counter" id="importCounter">0 个待确认</span>
+      </div>
+      <div class="dropzone">
+        <input type="file" id="fileInput" accept=".docx,.pdf,.doc,.csv,.txt,.md" multiple hidden>
+        <select id="importMode" class="backup-select" aria-label="录入方式">
+          <option value="new" selected>新增数据</option>
+          <option value="update">更新旧数据</option>
+        </select>
+        <select id="targetDoc" class="backup-select" aria-label="目标资料" style="display:none"></select>
+        <button class="btn ghost" id="pickFiles" type="button">选择文件</button>
+        <select id="pdfMode" class="backup-select" aria-label="PDF 无文本层时的处理方式">
+          <option value="auto" selected>PDF：文本层优先，无则 OCR</option>
+          <option value="model">PDF：文本层优先，无则用模型</option>
+        </select>
+        <span class="muted">新增要求名称不与已有资料重复；更新要求名称已存在；同名且内容相同不会重复入库。「清空待确认」只清预览，不能中断已开始的上传</span>
+      </div>
+      <div class="upload-progress" id="uploadProgress" style="display:none">
+        <span id="uploadStatus">上传中</span>
+        <span class="muted" id="uploadQueue"></span>
+        <button class="btn ghost danger" id="abortBtn" type="button">中断上传</button>
+      </div>
+      <div class="preview-list" id="previewList"></div>
+      <div class="import-actions">
+        <button class="btn primary" id="publishBtn" type="button" disabled>确认入库</button>
+        <button class="text-btn" id="clearPreview" type="button">清空待确认</button>
+      </div>
+    </section>
+
+    <section class="admin-card">
+      <div class="admin-card-head">
+        <div>
+          <h2>回收站</h2>
+          <p>按单份归档：归档后用户端不再检索，记录与快照保留。「未彻底删除项」可恢复，重启服务依旧保留；「已彻底删除项」重启服务后消失。名称 / 录入 / 归档 / 恢复 / 删除时间都会保留。</p>
+        </div>
+        <span class="counter" id="archiveCounter">—</span>
+      </div>
+      <div class="dataset-list" id="archiveList"></div>
+    </section>
+
+    <div class="star-panel" id="starPanel" hidden>
+    <section class="admin-card">
+      <div class="admin-card-head">
+        <div>
+          <h2>本体注册表</h2>
+          <p>手册技术类目 + 术语域 + 关系类型；上传时按它校验记录类型与必填字段。</p>
+        </div>
+        <span class="counter" id="ontologyCounter">—</span>
+      </div>
+      <div class="ontology-box" id="ontologyBox"></div>
+      <button class="text-btn" id="rebuildOntology" type="button">重建本体</button>
+<button class="text-btn" data-open-dir="config" type="button">打开本体配置目录</button>
+    </section>
+
+    <section class="admin-card">
+      <div class="admin-card-head">
+        <div>
+          <h2>语义增强</h2>
+          <p>术语向量召回 + 4B 低置信复核；上传时只补有原文依据的字段，模型候选单独标注。</p>
+        </div>
+        <span class="counter" id="semanticCounter">—</span>
+      </div>
+      <div class="semantic-box" id="semanticBox"></div>
+      <button class="text-btn" id="rebuildSemantic" type="button">重建向量索引</button>
+      <button class="text-btn" data-open-dir="external" type="button">打开术语目录</button>
+      <button class="text-btn" data-open-dir="datasets" type="button">打开上传数据目录</button>
+    </section>
+    </div>
+
+    <section class="admin-card">
+      <div class="admin-card-head">
+        <div>
+          <h2>入库资料</h2>
+          <p>显示库内有哪些资料。规范层（手册）只作参考，不作为用户侧检索数据源；「归档」= 把该资料移入回收站（用户端不再检索，可恢复）。</p>
+        </div>
+        <span class="counter" id="docCounter">—</span>
+      </div>
+      <div class="doc-list" id="docList"></div>
+      <p class="doc-legend">
+        记录数按入库单元计数：方剂 / 技术 / 证型处方各 1 条。
+        「36 条」= 36 个证型处方（三章 19/9/8），不是原书页数。
+        「缺原件」= 源文件未随数据提供，CIR 记录与原文片段仍在，不是记录丢失。
+      </p>
+    </section>
+
+    <p class="admin-note">
+      上传在页内完成；语义增强只补有原文依据的字段，不改写 CIR 事实。新增文稿仍先预览，确认后才入库。
+    </p>
+  </main>
+
+  <div class="save-bar" id="saveBar">
+    <div class="save-info">
+      <strong id="saveCount">—</strong>
+      <span id="saveHint">只影响新建对话</span>
+    </div>
+    <button class="btn primary" id="saveBtn" type="button">保存生效范围</button>
+  </div>
+
+  <div class="toast" id="toast" role="status" hidden></div>
+  <script src="/admin.js?v=20261119l"></script>
+</body>
+</html>

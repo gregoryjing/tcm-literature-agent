@@ -1,0 +1,74 @@
+{
+ "doc_id": "组成",
+ "title": "组成",
+ "layer": "managed",
+ "format": "docx",
+ "created_at": 1795073781.8494475,
+ "updated_at": 1796745838.459331,
+ "current_version": "新~v20261209-000358-68248f",
+ "record_count": 3,
+ "types": {
+  "formula": 2,
+  "case": 1
+ },
+ "semantic": {
+  "enabled": true,
+  "texts": 17,
+  "links": 16,
+  "links_low": 1,
+  "records": 2,
+  "model_checks": 10,
+  "pending": 0,
+  "skipped": 0,
+  "samples": [
+   {
+    "title": "止咳定喘汤",
+    "canonical": "急慢性支气管炎",
+    "surface": "急慢性支气管炎",
+    "score": 0.9997,
+    "source": "embedding"
+   },
+   {
+    "title": "止咳定喘汤",
+    "canonical": "慢性支气管炎",
+    "surface": "慢性支气管炎",
+    "score": 0.8325,
+    "source": "embedding"
+   },
+   {
+    "title": "止咳定喘汤",
+    "canonical": "支气管炎",
+    "surface": "支气管炎",
+    "score": 0.8051,
+    "source": "embedding"
+   },
+   {
+    "title": "止咳定喘汤",
+    "canonical": "气喘",
+    "surface": "气管哮喘",
+    "score": 0.7464,
+    "source": "embedding"
+   },
+   {
+    "title": "止咳定喘汤",
+    "canonical": "支气管哮喘",
+    "surface": "支气管哮喘",
+    "score": 0.9998,
+    "source": "embedding"
+   }
+  ]
+ },
+ "versions": [
+  {
+   "version": "新~v20261209-000358-68248f",
+   "record_count": 3,
+   "types": {
+    "formula": 2,
+    "case": 1
+   },
+   "sha256": "68248f21465e04969999c0fb2a8e443e740a37f309368b6fb90aedb648c8c0fa",
+   "filename": "组成.docx",
+   "created_at": 1796745838.459331
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+{
+ "ontology_version": "ontology@2026-v1",
+ "sources": {
+  "spec": "中医医疗技术手册2026（规范层：技术类目/操作字段）",
+  "terms": "data/04_terms/terms.jsonl（实体域）",
+  "relations": "data/03_cir/relations_tech.jsonl（关系类型）"
+ },
+ "entities": {
+  "domains": {
+   "disease": {
+    "count": 485,
+    "examples": [
+     "三叉神经痛",
+     "三痹",
+     "不孕",
+     "不寐",
+     "不射精"
+    ]
+   },
+   "formula": {
+    "count": 112,
+    "examples": [
+     "一贯煎",
+     "三仁汤",
+     "乌梅丸",
+     "九味羌活汤",
+     "二妙散"
+    ]
+   },
+   "herb": {
+    "count": 360,
+    "examples": [
+     "丁香",
+     "三七",
+     "丝瓜络",
+     "丹参",
+     "乌梅"
+    ]
+   },
+   "meridian": {
+    "count": 14,
+    "examples": [
+     "任脉",
+     "手厥阴心包经",
+     "手太阳小肠经",
+     "手太阴肺经",
+     "手少阳三焦经"
+    ]
+   },
+   "point": {
+    "count": 212,
+    "examples": [
+     "三焦俞",
+     "三间",
+     "三阳络",
+     "三阴交",
+     "上巨虚"
+    ]
+   },
+   "pulse": {
+    "count": 28,
+    "examples": [
+     "代脉",
+     "伏脉",
+     "促脉",
+     "动脉",
+     "实脉"
+    ]
+   },
+   "symptom": {
+    "count": 437,
+    "examples": [
+     "上扰清窍",
+     "下利清谷",
+     "下肢浮肿",
+     "不思饮食",
+     "不知秽洁"
+    ]
+   },
+   "syndrome": {
+    "count": 120,
+    "examples": [
+     "上焦湿热证",
+     "下焦湿热证",
+     "中焦湿热证",
+     "卫分证",
+     "厥阴病证"
+    ]
+   },
+   "tongue": {
+    "count": 25,
+    "examples": [
+     "光红无苔镜面舌",
+     "淡白舌少苔",
+     "淡白舌润滑苔",
+     "淡白舌薄白苔",
+     "淡紫舌"
+    ]
+   }
+  },
+  "technique_categories": [
+   {
+    "name": "针刺类技术",
+    "count": 32
+   },
+   {
+    "name": "其他类技术",
+    "count": 14
+   },
+   {
+    "name": "推拿类技术",
+    "count": 13
+   },
+   {
+    "name": "灸类技术",
+    "count": 12
+   },
+   {
+    "name": "中医微创类技术",
+    "count": 12
+   },
+   {
+    "name": "气功类技术",
+    "count": 12
+   },
+   {
+    "name": "敷熨熏浴类技术",
+    "count": 9
+   },
+   {
+    "name": "骨伤类技术",
+    "count": 9
+   },
+   {
+    "name": "肛肠类技术",
+    "count": 7
+   },
+   {
+    "name": "刮痧砭术类技术",
+    "count": 4
+   },
+   {
+    "name": "拔罐类技术",
+    "count": 4
+   }
+  ]
+ },
+ "relations": [
+  {
+   "type": "INDICATED_FOR",
+   "count": 1388
+  },
+  {
+   "type": "USES_POINT",
+   "count": 122
+  },
+  {
+   "type": "CONTRAINDICATED_FOR",
+   "count": 37
+  }
+ ],
+ "record_types": {
+  "formula": {
+   "required": [
+    "body.formula_name",
+    "evidence.original"
+   ]
+  },
+  "technique": {
+   "required": [
+    "body.tech_name",
+    "evidence.original"
+   ]
+  },
+  "regimen": {
+   "required": [
+    "disease",
+    "syndrome",
+    "points"
+   ]
+  },
+  "qa": {
+   "required": [
+    "body.question",
+    "body.answer",
+    "evidence.original"
+   ]
+  },
+  "case": {
+   "required": [
+    "body.chief_complaint",
+    "evidence.original"
+   ]
+  }
+ }
+}

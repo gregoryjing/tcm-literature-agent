@@ -1,0 +1,123 @@
+{
+  "saved_at": "2026-12-09T00:51:10",
+  "runs": {
+    "k1": {
+      "k": 1,
+      "n": 12,
+      "any_hit": 1.0,
+      "mrr": 1.0,
+      "neg_ok": 1.0,
+      "by_kind": {
+        "negative": {
+          "n": 1,
+          "neg_ok": 1.0
+        },
+        "technique_category": {
+          "n": 1,
+          "any_hit": 1.0,
+          "mrr": 1.0,
+          "must_recall": null
+        },
+        "technique_name": {
+          "n": 10,
+          "any_hit": 1.0,
+          "mrr": 1.0,
+          "must_recall": 1.0
+        }
+      },
+      "data_sha": {
+        "formulas_dedup.jsonl": "e3b0c44298fc1c14",
+        "techniques_linked.jsonl": "cdc2882d2fc19421",
+        "terms.jsonl": "3f710949046cc542",
+        "concept_bridge.json": "8ffea84a699885d9"
+      },
+      "eval_sha": "23f390a5378a65c5",
+      "data": {
+        "formula_main": 0,
+        "formula_named": 0.0,
+        "formula_composed": 0.0,
+        "formula_disease": 0.0,
+        "formula_name_polluted": 0.0,
+        "tech_count": 10,
+        "tech_indications": 0.9,
+        "tech_contra": 0.9,
+        "tech_steps": 1.0,
+        "tech_examples": 0.9,
+        "tech_disease": 0.9,
+        "tech_points": 0.1,
+        "tech_formulas": 4,
+        "tech_tables": 2,
+        "terms_total": 1793,
+        "terms_disease": 485,
+        "terms_formula": 112,
+        "terms_herb": 360,
+        "terms_meridian": 14,
+        "terms_point": 212,
+        "terms_pulse": 28,
+        "terms_symptom": 437,
+        "terms_syndrome": 120,
+        "terms_tongue": 25,
+        "relations": 156
+      }
+    },
+    "k5": {
+      "k": 5,
+      "n": 12,
+      "any_hit": 1.0,
+      "mrr": 1.0,
+      "neg_ok": 1.0,
+      "by_kind": {
+        "negative": {
+          "n": 1,
+          "neg_ok": 1.0
+        },
+        "technique_category": {
+          "n": 1,
+          "any_hit": 1.0,
+          "mrr": 1.0,
+          "must_recall": null
+        },
+        "technique_name": {
+          "n": 10,
+          "any_hit": 1.0,
+          "mrr": 1.0,
+          "must_recall": 1.0
+        }
+      },
+      "data_sha": {
+        "formulas_dedup.jsonl": "e3b0c44298fc1c14",
+        "techniques_linked.jsonl": "cdc2882d2fc19421",
+        "terms.jsonl": "3f710949046cc542",
+        "concept_bridge.json": "8ffea84a699885d9"
+      },
+      "eval_sha": "23f390a5378a65c5",
+      "data": {
+        "formula_main": 0,
+        "formula_named": 0.0,
+        "formula_composed": 0.0,
+        "formula_disease": 0.0,
+        "formula_name_polluted": 0.0,
+        "tech_count": 10,
+        "tech_indications": 0.9,
+        "tech_contra": 0.9,
+        "tech_steps": 1.0,
+        "tech_examples": 0.9,
+        "tech_disease": 0.9,
+        "tech_points": 0.1,
+        "tech_formulas": 4,
+        "tech_tables": 2,
+        "terms_total": 1793,
+        "terms_disease": 485,
+        "terms_formula": 112,
+        "terms_herb": 360,
+        "terms_meridian": 14,
+        "terms_point": 212,
+        "terms_pulse": 28,
+        "terms_symptom": 437,
+        "terms_syndrome": 120,
+        "terms_tongue": 25,
+        "relations": 156
+      }
+    }
+  }
+}
